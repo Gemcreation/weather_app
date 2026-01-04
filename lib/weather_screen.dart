@@ -21,6 +21,20 @@ class WeatherScreen extends StatelessWidget {
             )
         ],
       ),
+      body: Column(
+        children: [
+          const Placeholder(
+            fallbackHeight: 250,
+          ),
+          const SizedBox(height: 20),
+          const Placeholder(
+            fallbackHeight: 250,
+          ),
+          const Placeholder(
+            fallbackHeight: 250,
+          ),
+        ],
+      ),
     );
   }
 }
