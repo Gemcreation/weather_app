@@ -1,3 +1,5 @@
+import 'dart:ui';
+
 import 'package:flutter/material.dart';
 
 class WeatherScreen extends StatelessWidget {
@@ -32,30 +34,34 @@ class WeatherScreen extends StatelessWidget {
                 shape: RoundedRectangleBorder(
                   borderRadius: BorderRadius.circular(16),
                 ),
-                child: Padding(
-                  padding: const EdgeInsets.all(16.0),
-                  child: Column(
-                    children: [
-                      Text(
-                        "300 K",
-                        style: TextStyle(
-                          fontSize: 32,
-                          fontWeight: FontWeight.bold,
+                child: BackdropFilter(
+                  filter: ImageFilter.blur(sigmaX: 10, sigmaY: 10,
+                  ),
+                  child: Padding(
+                    padding: const EdgeInsets.all(16.0),
+                    child: Column(
+                      children: [
+                        Text(
+                          "300 K",
+                          style: TextStyle(
+                            fontSize: 32,
+                            fontWeight: FontWeight.bold,
+                          ),
                         ),
-                      ),
-                              const SizedBox(height: 20),
-                      Icon(
-                        Icons.cloud,
-                        size: 64,
-                      ),
-                              const SizedBox(height: 20),
-                      Text(
-                        "Rain",
-                        style: TextStyle(
-                          fontSize: 20,
+                                const SizedBox(height: 20),
+                        Icon(
+                          Icons.cloud,
+                          size: 64,
                         ),
-                      ),
-                    ],
+                                const SizedBox(height: 20),
+                        Text(
+                          "Rain",
+                          style: TextStyle(
+                            fontSize: 20,
+                          ),
+                        ),
+                      ],
+                    ),
                   ),
                 ),
               ),
