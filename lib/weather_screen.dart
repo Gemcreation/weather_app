@@ -1,6 +1,7 @@
 import 'dart:ui';
 
 import 'package:flutter/material.dart';
+import 'package:flutter/rendering.dart';
 
 class WeatherScreen extends StatelessWidget {
   const WeatherScreen({super.key});
@@ -78,163 +79,257 @@ class WeatherScreen extends StatelessWidget {
               "Weather Forecast",
             ),
             const SizedBox(height: 20),
-            Row(
-              children: [
-                Card(
-                  child: Container(
-                    padding:const EdgeInsets.all(8.0),
-                    decoration: BoxDecoration(
-                      borderRadius: BorderRadius.circular(12),
-                    ),
-                    child: Column(
-                      children: [
-                        Text(
-                          "03:00",
-                          style: TextStyle(
-                            fontSize: 16,
-                            fontWeight: FontWeight.bold,
+            SingleChildScrollView(
+              scrollDirection: Axis.horizontal,
+              child: Row(
+                children: [
+                  Card(
+                    child: Container(
+                      padding:const EdgeInsets.all(8.0),
+                      decoration: BoxDecoration(
+                        borderRadius: BorderRadius.circular(12),
+                      ),
+                      child: Column(
+                        children: [
+                          Text(
+                            "03:00",
+                            style: TextStyle(
+                              fontSize: 16,
+                              fontWeight: FontWeight.bold,
+                            ),
                           ),
-                        ),
-                        const SizedBox(height: 8,),
-                        Icon(
-                          Icons.cloud,
-                          size: 32,
-                        ),
-                        Text(
-                          "320.12",
-                          style: TextStyle(
-                            fontSize: 16,
+                          const SizedBox(height: 8,),
+                          Icon(
+                            Icons.cloud,
+                            size: 32,
                           ),
-                        ),
-                      ],
-                    ),
-                  ),
-                ),
-                
-                Card(
-                  child: Container(
-                    padding:const EdgeInsets.all(8.0),
-                    decoration: BoxDecoration(
-                      borderRadius: BorderRadius.circular(12),
-                    ),
-                    child: Column(
-                      children: [
-                        Text(
-                          "03:00",
-                          style: TextStyle(
-                            fontSize: 16,
-                            fontWeight: FontWeight.bold,
+                          Text(
+                            "320.12",
+                            style: TextStyle(
+                              fontSize: 16,
+                            ),
                           ),
-                        ),
-                        const SizedBox(height: 8,),
-                        Icon(
-                          Icons.cloud,
-                          size: 32,
-                        ),
-                        Text(
-                          "320.12",
-                          style: TextStyle(
-                            fontSize: 16,
-                          ),
-                        ),
-                      ],
+                        ],
+                      ),
                     ),
                   ),
-                ),
-
-                Card(
-                  child: Container(
-                    padding:const EdgeInsets.all(8.0),
-                    decoration: BoxDecoration(
-                      borderRadius: BorderRadius.circular(12),
-                    ),
-                    child: Column(
-                      children: [
-                        Text(
-                          "03:00",
-                          style: TextStyle(
-                            fontSize: 16,
-                            fontWeight: FontWeight.bold,
+                  
+                  Card(
+                    child: Container(
+                      padding:const EdgeInsets.all(8.0),
+                      decoration: BoxDecoration(
+                        borderRadius: BorderRadius.circular(12),
+                      ),
+                      child: Column(
+                        children: [
+                          Text(
+                            "03:00",
+                            style: TextStyle(
+                              fontSize: 16,
+                              fontWeight: FontWeight.bold,
+                            ),
                           ),
-                        ),
-                        const SizedBox(height: 8,),
-                        Icon(
-                          Icons.cloud,
-                          size: 32,
-                        ),
-                        Text(
-                          "320.12",
-                          style: TextStyle(
-                            fontSize: 16,
+                          const SizedBox(height: 8,),
+                          Icon(
+                            Icons.cloud,
+                            size: 32,
                           ),
-                        ),
-                      ],
-                    ),
-                  ),
-                ),
-
-                Card(
-                  child: Container(
-                    padding:const EdgeInsets.all(8.0),
-                    decoration: BoxDecoration(
-                      borderRadius: BorderRadius.circular(12),
-                    ),
-                    child: Column(
-                      children: [
-                        Text(
-                          "03:00",
-                          style: TextStyle(
-                            fontSize: 16,
-                            fontWeight: FontWeight.bold,
+                          Text(
+                            "320.12",
+                            style: TextStyle(
+                              fontSize: 16,
+                            ),
                           ),
-                        ),
-                        const SizedBox(height: 8,),
-                        Icon(
-                          Icons.cloud,
-                          size: 32,
-                        ),
-                        Text(
-                          "320.12",
-                          style: TextStyle(
-                            fontSize: 16,
-                          ),
-                        ),
-                      ],
+                        ],
+                      ),
                     ),
                   ),
-                ),
-
-                Card(
-                  child: Container(
-                    padding:const EdgeInsets.all(8.0),
-                    decoration: BoxDecoration(
-                      borderRadius: BorderRadius.circular(12),
-                    ),
-                    child: Column(
-                      children: [
-                        Text(
-                          "03:00",
-                          style: TextStyle(
-                            fontSize: 16,
-                            fontWeight: FontWeight.bold,
+              
+                  Card(
+                    child: Container(
+                      padding:const EdgeInsets.all(8.0),
+                      decoration: BoxDecoration(
+                        borderRadius: BorderRadius.circular(12),
+                      ),
+                      child: Column(
+                        children: [
+                          Text(
+                            "03:00",
+                            style: TextStyle(
+                              fontSize: 16,
+                              fontWeight: FontWeight.bold,
+                            ),
                           ),
-                        ),
-                        const SizedBox(height: 8,),
-                        Icon(
-                          Icons.cloud,
-                          size: 32,
-                        ),
-                        Text(
-                          "320.12",
-                          style: TextStyle(
-                            fontSize: 16,
+                          const SizedBox(height: 8,),
+                          Icon(
+                            Icons.cloud,
+                            size: 32,
                           ),
-                        ),
-                      ],
+                          Text(
+                            "320.12",
+                            style: TextStyle(
+                              fontSize: 16,
+                            ),
+                          ),
+                        ],
+                      ),
                     ),
                   ),
-                ),
-              ],
+              
+                  Card(
+                    child: Container(
+                      padding:const EdgeInsets.all(8.0),
+                      decoration: BoxDecoration(
+                        borderRadius: BorderRadius.circular(12),
+                      ),
+                      child: Column(
+                        children: [
+                          Text(
+                            "03:00",
+                            style: TextStyle(
+                              fontSize: 16,
+                              fontWeight: FontWeight.bold,
+                            ),
+                          ),
+                          const SizedBox(height: 8,),
+                          Icon(
+                            Icons.cloud,
+                            size: 32,
+                          ),
+                          Text(
+                            "320.12",
+                            style: TextStyle(
+                              fontSize: 16,
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                  ),
+              
+                  Card(
+                    child: Container(
+                      padding:const EdgeInsets.all(8.0),
+                      decoration: BoxDecoration(
+                        borderRadius: BorderRadius.circular(12),
+                      ),
+                      child: Column(
+                        children: [
+                          Text(
+                            "03:00",
+                            style: TextStyle(
+                              fontSize: 16,
+                              fontWeight: FontWeight.bold,
+                            ),
+                          ),
+                          const SizedBox(height: 8,),
+                          Icon(
+                            Icons.cloud,
+                            size: 32,
+                          ),
+                          Text(
+                            "320.12",
+                            style: TextStyle(
+                              fontSize: 16,
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                  ),
+                  //not need
+                  Card(
+                    child: Container(
+                      padding:const EdgeInsets.all(8.0),
+                      decoration: BoxDecoration(
+                        borderRadius: BorderRadius.circular(12),
+                      ),
+                      child: Column(
+                        children: [
+                          Text(
+                            "03:00",
+                            style: TextStyle(
+                              fontSize: 16,
+                              fontWeight: FontWeight.bold,
+                            ),
+                          ),
+                          const SizedBox(height: 8,),
+                          Icon(
+                            Icons.cloud,
+                            size: 32,
+                          ),
+                          Text(
+                            "320.12",
+                            style: TextStyle(
+                              fontSize: 16,
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                  ),
+                  Card(
+                    child: Container(
+                      padding:const EdgeInsets.all(8.0),
+                      decoration: BoxDecoration(
+                        borderRadius: BorderRadius.circular(12),
+                      ),
+                      child: Column(
+                        children: [
+                          Text(
+                            "03:00",
+                            style: TextStyle(
+                              fontSize: 16,
+                              fontWeight: FontWeight.bold,
+                            ),
+                          ),
+                          const SizedBox(height: 8,),
+                          Icon(
+                            Icons.cloud,
+                            size: 32,
+                          ),
+                          Text(
+                            "320.12",
+                            style: TextStyle(
+                              fontSize: 16,
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                  ),
+                  Card(
+                    child: Container(
+                      padding:const EdgeInsets.all(8.0),
+                      decoration: BoxDecoration(
+                        borderRadius: BorderRadius.circular(12),
+                      ),
+                      child: Column(
+                        children: [
+                          Text(
+                            "03:00",
+                            style: TextStyle(
+                              fontSize: 16,
+                              fontWeight: FontWeight.bold,
+                            ),
+                          ),
+                          const SizedBox(height: 8,),
+                          Icon(
+                            Icons.cloud,
+                            size: 32,
+                          ),
+                          Text(
+                            "320.12",
+                            style: TextStyle(
+                              fontSize: 16,
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                  ),
+                ],
+              ),
             ),
             const Placeholder(
               fallbackHeight: 250,
