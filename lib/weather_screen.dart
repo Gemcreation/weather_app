@@ -77,6 +77,38 @@ class WeatherScreen extends StatelessWidget {
             const Text(
               "Weather Forecast",
             ),
+            const SizedBox(height: 20),
+            Row(
+              children: [
+                SizedBox(
+                  width: 100,
+                  child: Card(
+                    child: Column(
+                      children: [
+                        Text(
+                          "03:00",
+                          style: TextStyle(
+                            fontSize: 16,
+                            fontWeight: FontWeight.bold,
+                          ),
+                        ),
+                        const SizedBox(height: 8,),
+                        Icon(
+                          Icons.cloud,
+                          size: 32,
+                        ),
+                        Text(
+                          "320.12",
+                          style: TextStyle(
+                            fontSize: 16,
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                ),
+              ],
+            ),
             const Placeholder(
               fallbackHeight: 250,
             ),
