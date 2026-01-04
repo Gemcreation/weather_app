@@ -26,6 +26,7 @@ class WeatherScreen extends StatelessWidget {
       body: Padding(
         padding: const EdgeInsets.all(16.0),
         child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             SizedBox(
               width: double.infinity,
@@ -34,42 +35,52 @@ class WeatherScreen extends StatelessWidget {
                 shape: RoundedRectangleBorder(
                   borderRadius: BorderRadius.circular(16),
                 ),
-                child: BackdropFilter(
-                  filter: ImageFilter.blur(sigmaX: 10, sigmaY: 10,
-                  ),
-                  child: Padding(
-                    padding: const EdgeInsets.all(16.0),
-                    child: Column(
-                      children: [
-                        Text(
-                          "300 K",
-                          style: TextStyle(
-                            fontSize: 32,
-                            fontWeight: FontWeight.bold,
+                child: ClipRRect(
+                  borderRadius: BorderRadius.circular(16),
+                  child: BackdropFilter(
+                    filter: ImageFilter.blur(
+                      sigmaX: 10, 
+                      sigmaY: 10,
+                    ),
+                    child: Padding(
+                      padding: const EdgeInsets.all(16.0),
+                      child: Column(
+                        children: [
+                          Text(
+                            "300 K",
+                            style: TextStyle(
+                              fontSize: 32,
+                              fontWeight: FontWeight.bold,
+                            ),
                           ),
-                        ),
-                                const SizedBox(height: 20),
-                        Icon(
-                          Icons.cloud,
-                          size: 64,
-                        ),
-                                const SizedBox(height: 20),
-                        Text(
-                          "Rain",
-                          style: TextStyle(
-                            fontSize: 20,
+                                  const SizedBox(height: 20),
+                          Icon(
+                            Icons.cloud,
+                            size: 64,
                           ),
-                        ),
-                      ],
+                                  const SizedBox(height: 20),
+                          Text(
+                            "Rain",
+                            style: TextStyle(
+                              fontSize: 20,
+                            ),
+                          ),
+                        ],
+                      ),
                     ),
                   ),
                 ),
               ),
             ),
             const SizedBox(height: 20),
+            //weather forecast cards
+            const Text(
+              "Weather Forecast",
+            ),
             const Placeholder(
               fallbackHeight: 250,
             ),
+            const SizedBox(height: 20),
             const Placeholder(
               fallbackHeight: 250,
             ),
