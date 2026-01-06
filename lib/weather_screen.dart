@@ -85,11 +85,31 @@ class WeatherScreen extends StatelessWidget {
               scrollDirection: Axis.horizontal,
               child: Row(
                 children: [
-                  HourlyForecastItem(),
-                  HourlyForecastItem(),
-                  HourlyForecastItem(),
-                  HourlyForecastItem(),
-                  HourlyForecastItem(),
+                  HourlyForecastItem(
+                    time: "00:00",
+                    icon: Icons.cloud,
+                    temperature: "301.22",
+                  ),
+                  HourlyForecastItem(
+                    time: "03:00",
+                    icon: Icons.sunny,
+                    temperature: "302.52",
+                  ),
+                  HourlyForecastItem(
+                    time: "06:00",
+                    icon: Icons.cloud,
+                    temperature: "300.22",
+                  ),
+                  HourlyForecastItem(
+                    time: "09:00",
+                    icon: Icons.sunny,
+                    temperature: "301.22",
+                  ),
+                  HourlyForecastItem(
+                    time: "12:00",
+                    icon: Icons.cloud,
+                    temperature: "304.12",
+                  ),
                 ],
               ),
             ),
