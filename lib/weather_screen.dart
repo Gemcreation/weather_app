@@ -2,6 +2,7 @@ import 'dart:ui';
 
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
+import 'package:weather_app/additional_info_item.dart';
 import 'package:weather_app/hourly_forecast_item.dart';
 
 class WeatherScreen extends StatelessWidget {
@@ -85,12 +86,15 @@ class WeatherScreen extends StatelessWidget {
               child: Row(
                 children: [
                   HourlyForecastItem(),
+                  HourlyForecastItem(),
+                  HourlyForecastItem(),
+                  HourlyForecastItem(),
+                  HourlyForecastItem(),
                 ],
               ),
             ),
-            const Placeholder(
-              fallbackHeight: 250,
-            ),
+            const SizedBox(height: 20),
+            AdditionalInfoItem(),
             const SizedBox(height: 20),
             const Placeholder(
               fallbackHeight: 250,
