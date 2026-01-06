@@ -94,11 +94,31 @@ class WeatherScreen extends StatelessWidget {
               ),
             ),
             const SizedBox(height: 20),
-            AdditionalInfoItem(),
-            const SizedBox(height: 20),
-            const Placeholder(
-              fallbackHeight: 250,
+            // AdditionalInfoItem(),
+            Row(
+              mainAxisAlignment: MainAxisAlignment.spaceAround,
+              children: [
+                AdditionalInfoItem(
+                  icon: Icons.water_drop,
+                  label: "Humidity",
+                  value: "91",
+                ),
+                AdditionalInfoItem(
+                  icon: Icons.air,
+                  label: "Wind Speed",
+                  value: "7.5",
+                ),
+                AdditionalInfoItem(
+                  icon: Icons.beach_access,
+                  label: "Pressure",
+                  value: "1000",
+                ),
+              ],
             ),
+            // const SizedBox(height: 20),
+            // const Placeholder(
+            //   fallbackHeight: 250,
+            // ),
           ],
         ),
       ),

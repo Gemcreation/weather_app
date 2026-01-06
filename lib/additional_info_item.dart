@@ -1,7 +1,15 @@
 import 'package:flutter/material.dart';
 
 class AdditionalInfoItem extends StatelessWidget {
-  const AdditionalInfoItem({super.key});
+  final IconData icon;
+  final String label;
+  final String value;
+  const AdditionalInfoItem({
+    super.key,
+    required this.icon,
+    required this.label,
+    required this.value,
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -10,13 +18,13 @@ class AdditionalInfoItem extends StatelessWidget {
               Column(
                 children: [
                   Icon(
-                    Icons.water_drop,
+                    icon,
                   ),
                   const SizedBox(height: 16,),
-                  Text("Humidity"),
+                  Text(label),
                   const SizedBox(height: 16,),
                   Text(
-                    "91",
+                    value,
                     style: TextStyle(
                       fontSize: 16,
                       fontWeight: FontWeight.bold,
